@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>ITP Creator Privacy Policy</title>
+    <meta name="description" content="Privacy Policy for ITP Creator." />
+    <link rel="stylesheet" href="../styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="shell nav">
+        <a class="brand" href="../">ITP Creator</a>
+        <nav class="links" aria-label="Site navigation">
+          <a href="../support/">Support</a>
+          <a href="../privacy/">Privacy Policy</a>
+        </nav>
+      </div>
+    </header>
+    <section class="hero">
+      <div class="shell">
+        <h1>ITP Creator Privacy Policy</h1>
+        <p class="meta">Effective date: 5 July 2026</p>
+      </div>
+    </section>
+    <main class="shell">
+      <section class="panel">
+        <p>
+          ITP Creator is a construction quality assurance app for creating Inspection Test Plans, recording
+          hold-point evidence, collecting sign-offs, syncing an authenticated user copy, and exporting project PDFs.
+        </p>
+      </section>
+
+      <section class="panel">
+        <h2>Data We Collect</h2>
+        <p>ITP Creator collects only the data needed to provide the app's construction QA workflow:</p>
+        <ul>
+          <li>Account information: email address, Supabase Auth user ID, and authentication session data.</li>
+          <li>Profile and settings: display name, company, default signing role, and photo compression preference.</li>
+          <li>
+            Project and ITP content: project names, client/principal names, superintendent and contractor details,
+            contract and project numbers, site addresses entered by the user, ITP titles/descriptions/statuses,
+            hold-point details, inspection criteria, standard references, locations/chainages, notes, timestamps,
+            and PDF content generated from those records.
+          </li>
+          <li>Photo evidence: photos taken with the camera or selected from the photo library for hold-point evidence, plus evidence timestamps.</li>
+          <li>Signature and sign-off records: typed signer name, company, signing role, comments, signed time, and generated signature record data.</li>
+          <li>Local cache and sync data: local SQLite records, local photo/signature files, sync queue entries, and cloud sync baselines used to keep the app usable onsite.</li>
+          <li>Support messages: any information a user chooses to send when contacting support.</li>
+        </ul>
+        <p>
+          ITP Creator does not intentionally collect location services data, contacts, microphone recordings,
+          financial information, health information, browsing history, search history, or advertising identifiers.
+        </p>
+      </section>
+
+      <section class="panel">
+        <h2>How We Use Data</h2>
+        <ul>
+          <li>Create, edit, sync, and delete projects, ITPs, hold points, photos, and signatures.</li>
+          <li>Authenticate users and keep each user's records separated.</li>
+          <li>Generate PDF previews and exported construction records.</li>
+          <li>Preserve local-first app behavior when network access is unavailable.</li>
+          <li>Provide support, troubleshoot issues, prevent abuse, and maintain service security.</li>
+          <li>Comply with legal, App Store, and platform requirements.</li>
+        </ul>
+      </section>
+
+      <section class="panel">
+        <h2>Camera And Photo Library Access</h2>
+        <p>
+          ITP Creator asks for camera or photo library access only when a user chooses to add photo evidence.
+          Photos are copied into app storage, compressed according to the user's setting, and synced to the user's
+          private cloud storage when cloud sync is enabled.
+        </p>
+      </section>
+
+      <section class="panel">
+        <h2>Data Storage And Service Providers</h2>
+        <p>ITP Creator stores app data locally on the user's device and, for authenticated cloud sync, in Supabase:</p>
+        <ul>
+          <li>Supabase Auth manages accounts and sessions.</li>
+          <li>Supabase Postgres stores the authenticated user's itp_ table records.</li>
+          <li>Supabase Storage stores private photo and signature objects in itp-photos and itp-signatures.</li>
+          <li>Supabase Edge Functions run account-deletion cleanup using server-side credentials that are never included in the mobile app.</li>
+        </ul>
+        <p>
+          Supabase and platform infrastructure may process technical request metadata, such as IP address and
+          security logs, to operate and protect the service. ITP Creator does not use this data for advertising or
+          tracking.
+        </p>
+      </section>
+
+      <section class="panel">
+        <h2>Sharing</h2>
+        <p>ITP Creator does not sell user data. It does not include third-party advertising SDKs or tracking SDKs.</p>
+        <p>
+          Users can choose to export or share PDFs from the app through the operating system share sheet. When a user
+          shares a PDF, the destination and recipient are controlled by the user and the selected sharing app.
+        </p>
+      </section>
+
+      <section class="panel">
+        <h2>Tracking And Advertising</h2>
+        <p>
+          ITP Creator does not track users across apps or websites owned by other companies, does not share data with
+          data brokers, and does not use data for targeted advertising.
+        </p>
+      </section>
+
+      <section class="panel">
+        <h2>Data Retention And Deletion</h2>
+        <p>
+          Project and account data is retained while the user's account remains active or while local app data remains
+          on the device.
+        </p>
+        <p>
+          Users can delete their account in the app from Settings by choosing Delete account and confirming the
+          destructive action. Successful account deletion removes the user's Supabase Auth account, app records from
+          the itp_ tables, private Storage objects in itp-photos and itp-signatures, and the active user's local
+          SQLite/cache state on that device.
+        </p>
+        <p>
+          Some provider backups, security logs, or operational records may remain for a limited period according to
+          infrastructure backup and security practices before they expire.
+        </p>
+        <p>
+          If a user cannot access the app to delete their account, they can contact support at
+          <a href="mailto:shaveennasar@gmail.com">shaveennasar@gmail.com</a>
+          and request deletion. Users should not send passwords or secret keys in support messages.
+        </p>
+      </section>
+
+      <section class="panel">
+        <h2>Children</h2>
+        <p>ITP Creator is not directed to children and is intended for construction and project quality assurance workflows.</p>
+      </section>
+
+      <section class="panel">
+        <h2>Contact</h2>
+        <p>Support email: <a href="mailto:shaveennasar@gmail.com">shaveennasar@gmail.com</a></p>
+        <p>
+          Support URL:
+          <a href="https://shaveen123-hash.github.io/itp-creator/support/">
+            https://shaveen123-hash.github.io/itp-creator/support/
+          </a>
+        </p>
+      </section>
+    </main>
+    <footer class="footer">
+      <div class="shell">Last updated 5 July 2026.</div>
+    </footer>
+  </body>
+</html>
