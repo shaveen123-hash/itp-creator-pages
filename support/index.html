@@ -30,7 +30,7 @@
           For help with ITP Creator, email
           <a href="mailto:shaveennasar@gmail.com">shaveennasar@gmail.com</a>.
         </p>
-        <p>Do not send passwords, Supabase keys, Apple credentials, or other secrets in support messages.</p>
+        <p>Do not send passwords, authentication codes, private keys, or other sensitive information in support messages.</p>
       </section>
 
       <section class="panel">
@@ -56,8 +56,13 @@
           <li>Confirm the destructive account deletion prompt.</li>
         </ol>
         <p>
-          Successful deletion removes the user's Supabase Auth account, cloud app records, private
-          photo/signature storage objects, and the active user's local cache on that device.
+          Successful account deletion removes the user's account, cloud project records, private photo and signature
+          files, and locally cached app data on that device.
+        </p>
+        <p>
+          For accounts connected to Sign in with Apple, the app asks the user to authorize with Apple again and
+          revokes Apple authorization before deletion. If reauthorization or revocation fails, no destructive
+          deletion starts.
         </p>
         <p>
           If you cannot sign in, email
@@ -83,7 +88,8 @@
       <section class="panel">
         <h2>Common Support Topics</h2>
         <ul>
-          <li>Sign-in or account creation issues.</li>
+          <li>Email/password, Apple, or Google sign-in and account creation issues.</li>
+          <li>Password-reset links that expired or were already used.</li>
           <li>Queued cloud sync items in Settings.</li>
           <li>Camera or photo library permission issues.</li>
           <li>PDF preview, export, or sharing issues.</li>
@@ -92,7 +98,7 @@
       </section>
     </main>
     <footer class="footer">
-      <div class="shell">Last updated 5 July 2026.</div>
+      <div class="shell">Last updated 12 July 2026.</div>
     </footer>
   </body>
 </html>
