@@ -20,7 +20,7 @@
     <section class="hero">
       <div class="shell">
         <h1>ITP Creator Privacy Policy</h1>
-        <p class="meta">Effective date: 5 July 2026</p>
+        <p class="meta">Effective date: 12 July 2026</p>
       </div>
     </section>
     <main class="shell">
@@ -35,7 +35,7 @@
         <h2>Data We Collect</h2>
         <p>ITP Creator collects only the data needed to provide the app's construction QA workflow:</p>
         <ul>
-          <li>Account information: email address, Supabase Auth user ID, and authentication session data.</li>
+          <li>Account information: email address, account identifier, authentication session data, and a name supplied by Apple or Google when the user chooses that sign-in method.</li>
           <li>Profile and settings: display name, company, default signing role, and photo compression preference.</li>
           <li>
             Project and ITP content: project names, client/principal names, superintendent and contractor details,
@@ -77,17 +77,12 @@
 
       <section class="panel">
         <h2>Data Storage And Service Providers</h2>
-        <p>ITP Creator stores app data locally on the user's device and, for authenticated cloud sync, in Supabase:</p>
-        <ul>
-          <li>Supabase Auth manages accounts and sessions.</li>
-          <li>Supabase Postgres stores the authenticated user's itp_ table records.</li>
-          <li>Supabase Storage stores private photo and signature objects in itp-photos and itp-signatures.</li>
-          <li>Supabase Edge Functions run account-deletion cleanup using server-side credentials that are never included in the mobile app.</li>
-        </ul>
         <p>
-          Supabase and platform infrastructure may process technical request metadata, such as IP address and
-          security logs, to operate and protect the service. ITP Creator does not use this data for advertising or
-          tracking.
+          ITP Creator stores app data locally on the user's device and uses Supabase to provide account
+          authentication, private cloud database storage, photo and signature storage, synchronization, and account
+          deletion. When selected by the user, Apple or Google also processes information required to authenticate
+          the account. These providers may process technical information such as IP addresses and security logs to
+          operate and protect their services. ITP Creator does not use this information for advertising or tracking.
         </p>
       </section>
 
@@ -116,9 +111,13 @@
         </p>
         <p>
           Users can delete their account in the app from Settings by choosing Delete account and confirming the
-          destructive action. Successful account deletion removes the user's Supabase Auth account, app records from
-          the itp_ tables, private Storage objects in itp-photos and itp-signatures, and the active user's local
-          SQLite/cache state on that device.
+          destructive action. Successful account deletion removes the user's account, cloud project records, private
+          photo and signature files, and locally cached app data on that device.
+        </p>
+        <p>
+          For an account connected to Sign in with Apple, ITP Creator asks the user to authorize with Apple again
+          and revokes the Apple authorization before deleting app data. If that revocation cannot be completed,
+          deletion stops before destructive data removal.
         </p>
         <p>
           Some provider backups, security logs, or operational records may remain for a limited period according to
@@ -148,7 +147,7 @@
       </section>
     </main>
     <footer class="footer">
-      <div class="shell">Last updated 5 July 2026.</div>
+      <div class="shell">Last updated 12 July 2026.</div>
     </footer>
   </body>
 </html>
